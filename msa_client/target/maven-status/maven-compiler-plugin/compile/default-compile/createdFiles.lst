@@ -1,0 +1,6 @@
+com\mycompany\msa_client\service\HealthCheckService.class
+com\mycompany\msa_client\service\ExampleService.class
+com\mycompany\msa_client\config\BootStrap.class
+com\mycompany\msa_client\config\CrossOriginResourceSharingFilter.class
+com\mycompany\msa_client\config\Producers.class
+com\mycompany\msa_client\service\package-info.class

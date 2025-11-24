@@ -1,0 +1,5 @@
+#!/bin/sh
+mvn clean package
+docker build -t parmarchirag/msa_res .
+docker rm -f msa_res 2>/dev/null || true
+docker run -it --name msa_res -p 8080:8080 --name msa_res parmarchirag/msa_res
